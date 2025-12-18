@@ -1,0 +1,7 @@
+<?php
+// Fake user database
+$users = [
+    "admin" => ["password" => "admin123", "role" => "admin"],
+    "student" => ["password" => "student123", "role" => "student"]
+];
+?>
